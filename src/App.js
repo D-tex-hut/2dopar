@@ -1,17 +1,7 @@
-import DashboardCard from "./components/organismo/DashboardCard";
+import MainTemplate from "./templates/MainTemplate";
 
 function App() {
-  return (
-    <div style={{
-      background: "#121212",
-      minHeight: "100vh",
-      display: "flex",
-      justifyContent: "center",
-      alignItems: "center"
-    }}>
-      <DashboardCard />
-    </div>
-  );
+  return <MainTemplate />;
 }
 
 export default App;
