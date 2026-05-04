@@ -1,0 +1,9 @@
+.indicator {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.percent {
+  color: #4ade80;
+}

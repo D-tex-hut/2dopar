@@ -1,0 +1,9 @@
+.main-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.icon {
+  font-size: 24px;
+}
