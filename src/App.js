@@ -1,6 +1,4 @@
-import Card from "./components/moleculas/Card";
-import MainInfo from "./components/moleculas/MainInfo";
-import Indicator from "./components/moleculas/Indicator";
+import DashboardCard from "./components/organismo/DashboardCard";
 
 function App() {
   return (
@@ -11,10 +9,7 @@ function App() {
       justifyContent: "center",
       alignItems: "center"
     }}>
-      <Card>
-        <MainInfo />
-        <Indicator />
-      </Card>
+      <DashboardCard />
     </div>
   );
 }
